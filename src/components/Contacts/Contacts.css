@@ -1,0 +1,130 @@
+.contacts-section {
+  padding: 80px 5%;
+  background: #f4f6f8;
+}
+
+.contacts-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.contacts-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1b4f72;
+  margin-bottom: 15px;
+}
+
+.contacts-text {
+  text-align: center;
+  color: #555;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+.contact-form {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #1b4f72;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #f18f01;
+}
+
+.send-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #1b4f72;
+  color: white;
+  font-size: 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.send-btn:hover {
+  background: #f18f01;
+}
+
+.status {
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: green;
+}
+
+/* ---------- Dark Theme ---------- */
+
+body[data-theme="dark"] .contacts-section {
+  background: #121212;
+}
+
+body[data-theme="dark"] .contact-form {
+  background: #242424;
+}
+
+body[data-theme="dark"] .contacts-section h2,
+body[data-theme="dark"] .form-group label {
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .contacts-text {
+  color: #cccccc;
+}
+
+body[data-theme="dark"] input,
+body[data-theme="dark"] textarea {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+body[data-theme="dark"] .send-btn {
+  background: #f18f01;
+}
+
+body[data-theme="dark"] .send-btn:hover {
+  background: #d97706;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+  .contacts-section {
+    padding: 60px 5%;
+  }
+
+  .contacts-section h2 {
+    font-size: 2rem;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+}

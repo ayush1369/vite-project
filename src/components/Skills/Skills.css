@@ -1,0 +1,113 @@
+.skills-section {
+  padding: 80px 5%;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.skills-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1b4f72;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.skills-section h2::after {
+  content: "";
+  width: 170px;
+  height: 5px;
+  background: #f18f01;
+  display: block;
+  margin: 12px auto;
+  border-radius: 4px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  background: #f4f6f8;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 6px solid #1b4f72;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.skill-header h3 {
+  color: #1b4f72;
+  font-size: 1.2rem;
+}
+
+.skill-header span {
+  color: #f18f01;
+  font-weight: bold;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #dddddd;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(to right, #1b4f72, #f18f01);
+  border-radius: 20px;
+  transition: width 0.8s ease;
+}
+
+/* ---------- Dark Theme ---------- */
+
+body[data-theme="dark"] .skills-section {
+  background: #121212;
+}
+
+body[data-theme="dark"] .skill-card {
+  background: #242424;
+  border-left-color: #f18f01;
+}
+
+body[data-theme="dark"] .skill-header h3 {
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .progress-bar {
+  background: #444;
+}
+
+body[data-theme="dark"] .progress {
+  background: linear-gradient(to right, #f18f01, #ffd166);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+  .skills-section h2 {
+    font-size: 2rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
