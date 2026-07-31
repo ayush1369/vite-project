@@ -19,7 +19,7 @@ function Project() {
       title: "Portfolio Website",
       description:
         "A modern responsive portfolio website built with React and Vite.",
-      image: "projectt.jpg",
+      image: "website.png",
       technologies: ["React", "CSS"],
       liveDemo: "#",
       github: "#",
@@ -31,7 +31,7 @@ function Project() {
       title: "Todo App",
       description:
         "A task management application with CRUD operations and local storage.",
-      image: "projectt.jpg",
+      image: "todo.png",
       technologies: ["JavaScript", "HTML", "CSS"],
       liveDemo: "#",
       github: "#",
