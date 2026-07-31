@@ -6,6 +6,9 @@ function Skills() {
     { name: "CSS", level: 80 },
     { name: "JavaScript", level: 70 },
     { name: "React", level: 85 },
+    { name: "C++",level:95},
+    { name: "C",level:88},
+    { name: "Python",level:95},
   ];
 
   return (

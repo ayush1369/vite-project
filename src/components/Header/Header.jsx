@@ -23,7 +23,7 @@ function Header() {
   return (
     <header className="site-header">
       <nav className="navbar">
-        <div className="logo">Ayush</div>
+        <div className="logo">ASG</div>
 
         <button
           className="menu-toggle"
